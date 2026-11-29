@@ -1,0 +1,5 @@
+Food           1200.00
+Transport         0.00
+Books           850.00
+Mobile          300.00
+qq               10.00
